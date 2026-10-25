@@ -1,0 +1,8 @@
+{
+  "name": "read-counter-example",
+  "version": "0.1.0",
+  "description": "Exemple pédagogique : compter les événements Read réussis.",
+  "author": {
+    "name": "XAIS (Xavier Delzenne)"
+  }
+}

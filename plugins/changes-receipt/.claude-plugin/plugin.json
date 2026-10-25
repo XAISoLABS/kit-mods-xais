@@ -1,0 +1,9 @@
+{
+  "name": "changes-receipt",
+  "version": "1.1.0",
+  "description": "Un reçu en termes simples après chaque tour : fichiers créés, modifiés et supprimés, par un outil ou par le shell, avec les tentatives en échec à part.",
+  "author": {
+    "name": "XAIS (Xavier Delzenne)"
+  },
+  "types": "./types/index.d.ts"
+}

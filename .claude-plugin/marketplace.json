@@ -1,0 +1,58 @@
+{
+  "name": "xais-mods",
+  "owner": {
+    "name": "XAIS (Xavier Delzenne)"
+  },
+  "plugins": [
+    {
+      "name": "terminal-pet",
+      "source": "./plugins/terminal-pet",
+      "description": "Un crabe en pixel art au-dessus de la zone de saisie, qui réagit en direct à ce que fait Claude. /pet pour les commandes."
+    },
+    {
+      "name": "dawn-skin",
+      "source": "./plugins/dawn-skin",
+      "description": "Thème Aube pour Claude Code, aux couleurs XAIS, avec des lignes d'outils colorées selon le risque. /skin pour l'activer ou le désactiver."
+    },
+    {
+      "name": "context-meter",
+      "source": "./plugins/context-meter",
+      "description": "Jauge du remplissage du contexte et du coût de la session, affichée au-dessus de la zone de saisie."
+    },
+    {
+      "name": "repo-heatmap",
+      "source": "./plugins/repo-heatmap",
+      "description": "Voyez où Claude regarde : une treemap du dépôt, en direct, qui s'allume quand des fichiers sont lus, cherchés ou modifiés."
+    },
+    {
+      "name": "flight-recorder",
+      "source": "./plugins/flight-recorder",
+      "description": "Voyez l'intérieur d'un tour : une frise de Gantt en direct des requêtes au modèle, des appels d'outils et des sous-agents, avec tokens et coût par couloir."
+    },
+    {
+      "name": "model-router",
+      "source": "./plugins/model-router",
+      "description": "Aiguille le travail des sous-agents pris en charge vers Sonnet ou Haiku, en gardant la conversation principale sur son modèle. /router pour les réglages."
+    },
+    {
+      "name": "output-tray",
+      "source": "./plugins/output-tray",
+      "description": "Un panneau latéral des fichiers créés pendant la session, avec Ouvrir, Afficher dans le Finder et Copier le chemin."
+    },
+    {
+      "name": "changes-receipt",
+      "source": "./plugins/changes-receipt",
+      "description": "Un reçu en termes simples après chaque tour : fichiers créés, modifiés et supprimés, par un outil ou par le shell, avec les tentatives en échec à part."
+    },
+    {
+      "name": "session-bookmarks",
+      "source": "./plugins/session-bookmarks",
+      "description": "Des signets explicites pour les sessions Claude Code où vous voulez revenir. /bm en enregistre un, /bm open les liste avec une commande de reprise à copier."
+    },
+    {
+      "name": "auto-handoff",
+      "source": "./plugins/auto-handoff",
+      "description": "Écrit une passation dans handoff/ avant que le contexte se remplisse ou soit compacté, et propose d'en repartir à la session suivante."
+    }
+  ]
+}

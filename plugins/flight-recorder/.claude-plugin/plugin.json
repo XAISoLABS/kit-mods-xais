@@ -1,0 +1,9 @@
+{
+  "name": "flight-recorder",
+  "version": "1.1.0",
+  "description": "Voyez l'intérieur d'un tour : une frise de Gantt en direct des requêtes au modèle, des appels d'outils et des sous-agents, avec tokens et coût par couloir.",
+  "author": {
+    "name": "XAIS (Xavier Delzenne)"
+  },
+  "types": "./types/index.d.ts"
+}

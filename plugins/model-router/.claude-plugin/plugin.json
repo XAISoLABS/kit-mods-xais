@@ -1,0 +1,9 @@
+{
+  "name": "model-router",
+  "version": "1.1.0",
+  "description": "Aiguille le travail des sous-agents pris en charge vers Sonnet ou Haiku, en gardant la conversation principale sur son modèle. /router pour les réglages.",
+  "author": {
+    "name": "XAIS (Xavier Delzenne)"
+  },
+  "types": "./types/index.d.ts"
+}

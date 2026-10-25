@@ -1,0 +1,23 @@
+{
+  "name": "session-bookmarks",
+  "version": "1.1.0",
+  "description": "Des signets explicites pour les sessions Claude Code où vous voulez revenir. /bm en enregistre un, /bm open les liste avec une commande de reprise à copier.",
+  "author": {
+    "name": "XAIS (Xavier Delzenne)"
+  },
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "bookmarksFile": {
+      "type": "string",
+      "title": "Fichier des signets",
+      "description": "Emplacement du fichier JSON des signets. Vide : ~/.claude/bookmarks/bookmarks.json. La variable d'environnement SESSION_BOOKMARKS_FILE l'emporte sur ce réglage.",
+      "default": ""
+    },
+    "titleModel": {
+      "type": "string",
+      "title": "Modèle des titres",
+      "description": "Alias du modèle pour le court appel qui rédige un titre quand /bm n'a pas de note.",
+      "default": "haiku"
+    }
+  }
+}

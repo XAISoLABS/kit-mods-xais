@@ -1,0 +1,9 @@
+{
+  "name": "terminal-pet",
+  "version": "1.1.0",
+  "description": "Un crabe en pixel art au-dessus de la zone de saisie, qui réagit en direct à ce que fait Claude. /pet pour les commandes.",
+  "author": {
+    "name": "XAIS (Xavier Delzenne)"
+  },
+  "types": "./types/index.d.ts"
+}

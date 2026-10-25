@@ -1,0 +1,9 @@
+{
+  "name": "output-tray",
+  "version": "1.1.0",
+  "description": "Un panneau latéral des fichiers créés pendant la session, avec Ouvrir, Afficher dans le Finder et Copier le chemin.",
+  "author": {
+    "name": "XAIS (Xavier Delzenne)"
+  },
+  "types": "./types/index.d.ts"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "auto-handoff",
+  "version": "1.1.0",
+  "description": "Écrit une passation dans handoff/ avant que le contexte se remplisse ou soit compacté, et propose d'en repartir à la session suivante.",
+  "author": {
+    "name": "XAIS (Xavier Delzenne)"
+  },
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "threshold": {
+      "type": "number",
+      "title": "Seuil de contexte (%)",
+      "description": "Écrire une passation automatiquement quand la fenêtre de contexte atteint ce remplissage. /autohandoff threshold <n> l'emporte sur ce réglage.",
+      "default": 85
+    },
+    "enabled": {
+      "type": "boolean",
+      "title": "Passations automatiques",
+      "description": "Écrire des passations automatiquement au seuil et avant le compactage. /autohandoff on|off l'emporte sur ce réglage.",
+      "default": true
+    }
+  }
+}

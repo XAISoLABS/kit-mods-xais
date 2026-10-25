@@ -1,0 +1,9 @@
+{
+  "name": "context-meter",
+  "version": "1.1.0",
+  "description": "Jauge du remplissage du contexte et du coût de la session, affichée au-dessus de la zone de saisie.",
+  "author": {
+    "name": "XAIS (Xavier Delzenne)"
+  },
+  "types": "./types/index.d.ts"
+}

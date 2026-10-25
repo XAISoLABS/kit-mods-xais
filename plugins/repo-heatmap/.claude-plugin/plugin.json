@@ -1,0 +1,9 @@
+{
+  "name": "repo-heatmap",
+  "version": "1.1.0",
+  "description": "Voyez où Claude regarde : une treemap du dépôt, en direct, qui s'allume quand des fichiers sont lus, cherchés ou modifiés.",
+  "author": {
+    "name": "XAIS (Xavier Delzenne)"
+  },
+  "types": "./types/index.d.ts"
+}
